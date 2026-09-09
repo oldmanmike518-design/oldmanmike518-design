@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Michael Langer — Entrepreneur, Traveler, Builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e0e0e"/>
+      <stop offset="1" stop-color="#080808"/>
+    </linearGradient>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- name -->
+  <text x="600" y="158" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="76" letter-spacing="3" fill="#f0f0f0">Michael Langer</text>
+
+  <!-- red accent rule -->
+  <rect x="540" y="188" width="120" height="3" fill="#b01010"/>
+
+  <!-- tagline -->
+  <text x="600" y="235" text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="21" letter-spacing="9" fill="#9a9a9a">ENTREPRENEUR &#183; TRAVELER &#183; BUILDER</text>
+
+  <!-- location -->
+  <text x="600" y="280" text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="13" letter-spacing="5" fill="#6a6a6a">ALEXANDRIA, EGYPT</text>
+</svg>
