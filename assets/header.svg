@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Michael Langer — Entrepreneur, Traveler, Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Michael Steven Langer. Sales Professional · AI Builder · GTM Innovator.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0e0e0e"/>
@@ -11,20 +11,26 @@
   <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#1a1a1a" stroke-width="1"/>
 
   <!-- name -->
-  <text x="600" y="158" text-anchor="middle"
+  <text x="600" y="130" text-anchor="middle"
         font-family="Georgia, 'Times New Roman', serif"
-        font-size="76" letter-spacing="3" fill="#f0f0f0">Michael Langer</text>
+        font-size="72" letter-spacing="3" fill="#f0f0f0">Michael Steven Langer</text>
 
   <!-- red accent rule -->
-  <rect x="540" y="188" width="120" height="3" fill="#b01010"/>
+  <rect x="540" y="164" width="120" height="3" fill="#b01010"/>
 
   <!-- tagline -->
-  <text x="600" y="235" text-anchor="middle"
+  <text x="600" y="211" text-anchor="middle"
         font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="21" letter-spacing="9" fill="#9a9a9a">ENTREPRENEUR &#183; TRAVELER &#183; BUILDER</text>
+        font-size="25" letter-spacing="3" fill="#9a9a9a">Sales Professional &#183; AI Builder &#183; GTM Innovator</text>
 
-  <!-- location -->
-  <text x="600" y="280" text-anchor="middle"
+  <!-- location and availability -->
+  <text x="600" y="255" text-anchor="middle"
         font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="13" letter-spacing="5" fill="#6a6a6a">ALEXANDRIA, EGYPT</text>
+        font-size="14" letter-spacing="2" fill="#6a6a6a">U.S. citizen based in Alexandria, Egypt</text>
+  <text x="600" y="279" text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="13" letter-spacing="2" fill="#6a6a6a">Experienced working U.S. business hours</text>
+  <text x="600" y="307" text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, sans-serif"
+        font-size="13" letter-spacing="2" fill="#9a9a9a">Open to full-time remote roles</text>
 </svg>
