@@ -13,7 +13,7 @@ I’m Michael Langer, a sales professional and builder. I create practical softw
 ### Selected work
 
 - **[Prompt Duel](https://promptduelai.com)** — A game you play by speaking, against AI opponents and an AI judge. I designed and built it.
-- **[Agent Sandbox](https://github.com/oldmanmike518-design/agent-sandbox)** — A service for testing how autonomous AI agents behave around software they were not built for. I built it. **Experimental public alpha.** [View the service](https://agent-sandbox-xvx2.onrender.com).
+- **[Agent Sandbox](https://github.com/oldmanmike518-design/agent-sandbox)** — A service for testing how autonomous AI agents behave around software they were not built for. I built it. **Experimental public alpha.** [View the service](https://sandbox.mikeslanger.com).
 - **Swivl** — I work in sales development at Swivl, selling to K-12 school districts. I research and write my own outreach cadences, and I have built internal tools that support the work, including AI-assisted account research and prioritization. These tools are internal. There is no public link, and I do not share screenshots or data from them.
 
 ### Prototypes and creative work
