@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Michael Steven Langer. Sales Professional · AI Builder · GTM Innovator.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Michael Steven Langer. Sales · AI Tools · Independent Research.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0e0e0e"/>
@@ -21,7 +21,7 @@
   <!-- tagline -->
   <text x="600" y="211" text-anchor="middle"
         font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="25" letter-spacing="3" fill="#9a9a9a">Sales Professional &#183; AI Builder &#183; GTM Innovator</text>
+        font-size="25" letter-spacing="3" fill="#9a9a9a">Sales &#183; AI Tools &#183; Independent Research</text>
 
   <!-- location and availability -->
   <text x="600" y="255" text-anchor="middle"
@@ -32,5 +32,5 @@
         font-size="13" letter-spacing="2" fill="#6a6a6a">Experienced working U.S. business hours</text>
   <text x="600" y="307" text-anchor="middle"
         font-family="'Helvetica Neue', Arial, sans-serif"
-        font-size="13" letter-spacing="2" fill="#9a9a9a">Open to full-time remote roles</text>
+        font-size="13" letter-spacing="2" fill="#9a9a9a">Open to remote roles, contracts &amp; research collaborations</text>
 </svg>
