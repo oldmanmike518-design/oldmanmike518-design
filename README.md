@@ -18,7 +18,7 @@ Today I work in sales development at Swivl, partnering with school districts acr
 
 ### Other public projects
 
-- **[Prompt Duel](https://promptduelai.com)** ([GitHub org](https://github.com/prompt-duel-ai)): A voice-first AI persuasion game against AI opponents and an AI judge. Source code is private. [Design retrospective](https://mikeslanger.com/research/prompt-duel/)
+- **[Prompt Duel](https://promptduelai.com)** ([GitHub org](https://github.com/prompt-duel-ai)): A free, voice-first strategy game against AI opponents and an AI judge. Source code is private. [Design retrospective](https://mikeslanger.com/research/prompt-duel/)
 - **[Paper Argument Stress Tester](https://paper-stress-tester-production.up.railway.app/)** (Public prototype): A writing tool for compiling notes, critiquing arguments, and rehearsing oral defenses. AI workflows are experimental. [Worked example](https://mikeslanger.com/research/oral-defense/)
 
 ---
